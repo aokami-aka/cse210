@@ -1,0 +1,31 @@
+# What is Abstraction?
+
+Abstraction is one of the core principles of Object Oriented Programming. It means keeping irrelevant implementation details private while providing only relevant information to the user. We can concentrate on what our objects do.
+
+One benefit to using Abstraction is that it makes your programs easier to maintain. If we change how something works inside a class then other parts of the program do not have to be changed. As long as the class provides the same methods and functions the rest of the program will still work. This reduces the amount of dependencies in your software.
+
+An example of Abstraction from my Journal Program is the Journal class. This class is responsible for managing entries. Instead of allowing the Program class to manipulate the list of entries directly I have created a method called AddEntry().
+
+For Example,
+
+// Journal Class
+
+public void AddEntry(Entry entry)
+
+{
+
+_entries.Add(entry);
+
+}
+
+// Program Class
+
+journal.AddEntry(entry);
+
+This is an example of Abstraction as the Program class does not need to know how the journal is storing their entries. All they need to know is that they can call AddEntry().
+
+If I wanted to change how the journal stores their entries in the future to something else, I could just change the Journal class.
+
+Another example is the PromptGenerator class. This class provides random writing prompts. The Program class just calls GetRandomPrompt().
+
+Overall Abstraction is important as it helps organise your code. It keeps irrelevant implementation details hidden and makes your software easier to understand, maintain and improve.
