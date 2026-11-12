@@ -1,0 +1,40 @@
+W03 Assignment: Define Encapsulation
+
+What is encapsulation and why is it important?
+
+Encapsulation is one of the key concepts of Object Oriented Programming (OOP). It allows you to group data and its associated methods into a class. The inner workings of an object can only be accessed by specific means.
+
+One benefit of encapsulation is that your data is protected. By making the attributes of your class private you cannot have any other part of your code changing them. Any other classes will have to interact with the object using the public methods. This makes code much more maintainable, understandable and controlled. There is less chance of any unexpected errors.
+
+An example of encapsulation can be seen in my Scripture Memorizer Program. I have a Word class which holds the text of a word and a boolean to indicate if it is hidden. These both are private.
+
+For example:
+
+```
+public class Word
+{
+private string _text;
+private bool _isHidden;
+
+public void Hide()
+{
+_isHidden = true;
+}
+
+public void Show()
+{
+_isHidden = false;
+}
+
+public bool IsHidden()
+{
+return _isHidden;
+}
+}
+```
+
+Here, _text and _isHidden are both private. Other classes cannot interact with these variables directly. They can only interact with them using public methods like Hide(), Show() and IsHidden()
+
+This is important as the Word class is controlling how it’s inner workings are handled. For example, the Scripture class doesn’t need to know how the hiding is being done. It just needs to call the Hide() method.
+
+Overall, encapsulation makes software more organised, secure and maintainable.
