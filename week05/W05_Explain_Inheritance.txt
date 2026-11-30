@@ -1,0 +1,24 @@
+A class can inherit properties and methods from another class. The original class is known as a base/parent class. Classes that inherit from this class are known as derived/child classes.
+
+Inheritance is useful as it enables us to re-use code. Multiple classes can all refer back to a base class which holds the shared properties and methods for those classes. Software can therefore be easily maintained and there is less need for duplicate code. Developers can also then structure their code in a more effective manner.
+
+Within my Mindfulness Program, I constructed a base class labelled ‘Activity’. This was used by three further classes including: BreathingActivity, ListingActivity and ReflectingActivity. All these classes had access to the properties and methods within Activity.
+
+Below is an example from my program:
+
+public class BreathingActivity : Activity
+{
+public BreathingActivity()
+{
+SetActivityDetails(
+"Breathing Activity",
+"This activity will help you relax by walking you through breathing in and out slowly."
+);
+}
+}
+
+Within this example, the BreathingActivity class inherits from Activity (this is indicated by the colon ‘:’). Therefore it can access the methods from Activity (for example DisplayStartingMessage(), DisplayEndingMessage(), ShowSpinner() and ShowCountDown()), without needing to re-define them.
+
+ListingActivity and ReflectingActivity both follow the same approach. As well as accessing the properties and methods from Activity, each class also has its own methods and role.
+
+Therefore, inheritance successfully enables developers to re-use code and ensures that each class remains dedicated to its role. Being able to do this is key as it results in well structured, adaptable and extendable software. Further features and/or classes can then easily be introduced.
