@@ -4,6 +4,11 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello World! This is the EternalQuest Project.");
+        GoalManager manager = new GoalManager();
+        manager.Start();
     }
 }
+
+// Exceeded requirements:
+// Added a leveling system with different player titles.
+// Players advance as they earn points through their goals.

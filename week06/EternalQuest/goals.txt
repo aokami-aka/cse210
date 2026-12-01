@@ -1,0 +1,3 @@
+9450
+SimpleGoal:as, as, 450, True
+EternalGoal: aaa, asd, 9000
