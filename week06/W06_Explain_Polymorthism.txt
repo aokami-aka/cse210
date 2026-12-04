@@ -1,0 +1,41 @@
+What Is Polymorphism?
+
+Polymorphism is an integral concept in Object Oriented Programming. As the name suggests, it involves something having ‘many forms.’. Within programming this means that objects belonging to different classes can all be viewed as being from a shared base class. Each of these objects can then implement their own version of methods.
+
+Polymorphism enables code to be both adaptable and re-usable. Rather than needing to write different code for each type of object, objects can inherit behaviour from a common base class. Further, when new object types are introduced, there is no need to modify previously written code.
+
+My Eternal Quest programme provides an example of polymorphism. A base class named ‘Goal’ was defined, along with 3 sub-classes; ‘SimpleGoal’, ‘EternalGoal’ and ‘ChecklistGoal’. Each of these classes re-defines methods including ‘RecordEvent()’ and ‘IsComplete()’, so as to exhibit behaviour appropriate for each goal type.
+
+For instance:
+
+Goal selectedGoal = _goals[index];
+
+selectedGoal.RecordEvent();
+
+
+Although the variable ‘selectedGoal’ is of type Goal, the method that is called is determined by which object it is pointing to.
+
+The ‘SimpleGoal’ class defines the method as:
+
+public override void RecordEvent()
+{
+if (!_isComplete)
+{
+_isComplete = true;
+}
+}
+
+
+Whereas the ‘EternalGoal’ class defines it as:
+
+public override void RecordEvent()
+{
+// Eternal goals can be recorded repeatedly.
+}
+
+
+The ‘ChecklistGoal’ class too has its own definition. In this case, the completion counter is incremented until the desired level of completion is achieved.
+
+Therefore, it is clear that different outcomes can result from calling the same method, according to the true class of the object.
+
+To summarise, polymorphism is significant as it enables structured, adaptable and easily maintained programmes to be produced. Within my Eternal Quest programme, it therefore enables me to control various goal types via a shared base class. At the same time, the behaviour associated with each type of goal remains distinct.
